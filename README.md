@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Anirudh12118/LeetCode-Questions/tree/master/0141-linked-list-cycle) |
 | [0203-remove-linked-list-elements](https://github.com/Anirudh12118/LeetCode-Questions/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/Anirudh12118/LeetCode-Questions/tree/master/0234-palindrome-linked-list) |
+| [0707-design-linked-list](https://github.com/Anirudh12118/LeetCode-Questions/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Anirudh12118/LeetCode-Questions/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Anirudh12118/LeetCode-Questions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Two Pointers
@@ -73,4 +74,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Anirudh12118/LeetCode-Questions/tree/master/0217-contains-duplicate) |
+## Design
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/Anirudh12118/LeetCode-Questions/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
